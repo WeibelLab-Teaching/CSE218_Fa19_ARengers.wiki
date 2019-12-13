@@ -35,6 +35,7 @@ Similarly, if you want to quit, click 'Menu' button.
 ### Tips:
 For Zoom:
 - Zoom team please add something here
+
 For Subtitle:
 - Our system currently supports 1-on-1 conversation ONLY. The performance is not guaranteed in conversation scenarios other than that.
 - Please avoid two people speaking simultaneously, which may cause confusion. We may support that functionalities in our further releases.
