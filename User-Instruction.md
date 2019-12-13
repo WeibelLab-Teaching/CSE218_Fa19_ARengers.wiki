@@ -34,7 +34,8 @@ Similarly, if you want to quit, click 'Menu' button.
 
 ### Tips:
 For Zoom:
-- Zoom team please add something here
+- Our system currently only supports magnifying ONE image at a time. If you retake the image, images you took previously would disappear.
+- Taking images may take several seconds, we appreciate your patience :)
 
 For Subtitle:
 - Our system currently supports 1-on-1 conversation ONLY. The performance is not guaranteed in conversation scenarios other than that.
