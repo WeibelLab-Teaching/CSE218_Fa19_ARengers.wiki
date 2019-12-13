@@ -36,6 +36,9 @@ Similarly, if you want to quit, click 'Menu' button.
 For Zoom:
 - Our system currently only supports magnifying ONE image at a time. If you retake the image, images you took previously would disappear.
 - Taking images may take several seconds, we appreciate your patience :)
+- Please zoom-in an area where it has decent lighting in order to avoid long camera exposure time which could lead to a blurring image.
+- If the frame is over the camera viewpoint, the photo would not be taken. Thus, please scale it down and retake the photo.
+- Due to the constraint of the Hololens, please do your gesture slowly in order to make sure the camera has detected your command.
 
 For Subtitle:
 - Our system currently supports 1-on-1 conversation ONLY. The performance is not guaranteed in conversation scenarios other than that.
